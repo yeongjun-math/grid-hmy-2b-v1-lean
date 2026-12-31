@@ -1,0 +1,99 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Sharp four-cycle supersaturation on q²+q+1 vertices",
+    "description": "For sufficiently large even q and integer t with 0 ≤ 2t ≤ q, every simple graph on q²+q+1 vertices with q(q+1)²/2+t edges has at least t(q−1) four-cycles. Equality holds precisely for extensions of a polarity graph with q(q+1)²/2 edges by a matching of t edges on its absolute points. For sufficiently large powers of two the minimum is attained for every such t.",
+    "authors": [
+      "Yeongjun Kim"
+    ],
+    "responsible_maintainers": [
+      "Yeongjun Kim"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35"
+    ]
+  },
+  "sources": [
+    {
+      "type": "paper",
+      "title": "Sharp four-cycle supersaturation on q²+q+1 vertices",
+      "authors": [
+        "Yeongjun Kim"
+      ],
+      "relationship": "formalizes",
+      "note": "Theorems 1.1 and 1.2. The formalization also includes t = 0. Manuscript PDF SHA-256 f60bfcf7ef96af02a44c0bc1d5062e0df5b6339bda17cf6fc7468628f13ac9a9. The formal proof uses finite estimates and does not certify the limiting arguments in the text."
+    },
+    {
+      "type": "paper",
+      "title": "Stability and supersaturation of 4-cycles",
+      "authors": [
+        "J. He",
+        "J. Ma",
+        "T. Yang"
+      ],
+      "id": "https://arxiv.org/abs/1912.00986v1",
+      "relationship": "background",
+      "note": "Question 10.5 on page 38 asks whether the minimum is t(q−1) for large powers of two and every integer 1 ≤ t ≤ q/2. The equality classification and the inclusion of t = 0 go beyond that question."
+    }
+  ],
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI ChatGPT and Codex",
+        "tool_setup": "AI-assisted mathematical research, Lean proof development, and preparation of the explicit statement modules."
+      }
+    ],
+    "notes": "The author directed the work. ChatGPT and Codex assisted with the mathematics and formalization. Claude Code reviewed drafts. No independent human verification of the paper or the solution is asserted."
+  },
+  "review": {
+    "status": "unchecked",
+    "notes": "No independent human review of this statement-to-proof pairing is claimed."
+  },
+  "status": {
+    "scope": "For sufficiently large even q and integer t with 0 ≤ 2t ≤ q, every simple graph on q²+q+1 vertices with q(q+1)²/2+t edges has at least t(q−1) four-cycles. Equality holds precisely for extensions of a polarity graph with q(q+1)²/2 edges by a matching of t edges on its absolute points. For sufficiently large powers of two the minimum is attained for every such t. The local checks do not include an official Comparator run or an external registry verdict. The solution proves the two main results by finite estimates. It does not certify the limiting arguments as written. The zero sorry_count applies to Solution and its proof dependencies. Challenge has three intentional placeholders and is not imported by Solution.",
+    "sorry_count": 0,
+    "main_results": [
+      {
+        "declaration": "GridHMY.full_interval",
+        "file": "Solution.lean",
+        "comparator_config": "comparator.json",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      {
+        "declaration": "GridHMY.even_full_classification",
+        "file": "Solution.lean",
+        "comparator_config": "comparator.json",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      {
+        "declaration": "GridHMY.powers_of_two",
+        "file": "Solution.lean",
+        "comparator_config": "comparator.json",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      }
+    ]
+  },
+  "alignment": "IsLeast includes attainment. The even-order classification gives a lower bound and an equivalence on arbitrary finite vertex types. The proof does not establish attainment for all even orders."
+}

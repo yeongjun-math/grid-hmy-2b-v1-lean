@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GridHMY.full_interval",
+    "GridHMY.even_full_classification",
+    "GridHMY.powers_of_two"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "GridHMY.spectrum",
+    "GridHMY.matchingExtension",
+    "GridHMY.classifies"
+  ]
+}
