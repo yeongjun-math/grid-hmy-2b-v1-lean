@@ -11,9 +11,5 @@
     "Quot.sound",
     "Classical.choice"
   ],
-  "definition_names": [
-    "GridHMY.spectrum",
-    "GridHMY.matchingExtension",
-    "GridHMY.classifies"
-  ]
+  "definition_names": []
 }

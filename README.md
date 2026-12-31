@@ -14,7 +14,7 @@ The statements include t = 0. The paper starts at t = 1. The edge count fixes th
 
 ## Verification
 
-Use Lean 4.37.0 and the locked dependencies. From the project root, run `lake exe cache get` to fetch cached Mathlib artifacts, then `lake build`. The default targets are Challenge and Solution. The former specifies three statements, the latter proves them. The three placeholders in Challenge.lean specify the questions. No solution depends on the challenge module. Solution.lean imports HMY.EvenFull and instantiates the explicit graph definitions. Its transitive project dependencies contain the proof. The formal proof uses finite estimates and differs in organization from the paper. The comparison configuration names the three results and their three shared definitions.
+Use Lean 4.37.0 and the locked dependencies. From the project root, run `lake exe cache get` to fetch cached Mathlib artifacts, then `lake build`. The default targets are Challenge and Solution. The former specifies three statements, the latter proves them. The three placeholders in Challenge.lean specify the questions. No solution depends on the challenge module. Solution.lean imports HMY.EvenFull and instantiates the explicit graph definitions. Its transitive project dependencies contain the proof. The formal proof uses finite estimates and differs in organization from the paper. The comparator checks three theorem statements. The definitions of spectrum, matchingExtension and classifies are fixed in the challenge. There are no definition holes.
 
 ## Authorship
 
